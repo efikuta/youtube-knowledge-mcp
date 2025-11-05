@@ -2,6 +2,10 @@
 
 Production-ready Model Context Protocol (MCP) server that turns YouTube into a queryable knowledge source. Search, fetch details, analyze transcripts/comments, and power AI workflows with optional LLMs. Built for Claude Desktop and other MCP clients.
 
+<a href="https://glama.ai/mcp/servers/@efikuta/youtube-knowledge-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@efikuta/youtube-knowledge-mcp/badge" alt="YouTube Knowledge MCP server" />
+</a>
+
 ### Why this is special
 
 - **Fast + quota-aware** YouTube API access with caching
